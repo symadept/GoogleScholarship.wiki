@@ -7,7 +7,7 @@ I am capturing anything that I can't store in mind, here...!
 1. Rectangles whose borders may/may not be visible on the screen
 
 ### Viewgroups
-1. Viewgroups are interherited from View
+1. Viewgroups are interherited from View class, hence any Viewgroup is a View itself.
 #### Framelayout
 1. Child placed top left corner
 1. Only one single item is displayed
@@ -23,8 +23,14 @@ I am capturing anything that I can't store in mind, here...!
 1. Views fills up cells of Grid or spans multiple cells of the Grid
 
 #### Constraint layout
-1. Viewgroups can be combined within them but may result into various issues
+##### Introduction
+1. Viewgroups can be nested resulting into tons of possibilities of the View layouts.
+1. But nesting may effect performance of rendering.
 1. Hence, constraint layout is introduced
+
+##### Definition
+1. Constraint layout is similar to Relative layout where views are placed either **Relative-to-parent** or **One-another**.
+1. But with constraints/restrictions on how each view can be **POSITIONED** or **SCALED**.
 
 
 
