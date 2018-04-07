@@ -1,7 +1,8 @@
-# Gotchas of Grow with Google via Udacity...!
+# Gotchas of Grow with Google via Udacity Apr'18
 I am capturing anything that I can't store in mind, here...!
+***
 
-#Lesson 12 - Views
+# Lesson 12 - Completing the UI
 ## Views & Viewgroups
 ### Views: 
 1. Rectangles whose borders may/may not be visible on the screen
@@ -31,6 +32,17 @@ I am capturing anything that I can't store in mind, here...!
 ##### Definition
 1. Constraint layout is similar to Relative layout where views are placed either **Relative-to-parent** or **One-another**.
 1. But with constraints/restrictions on how each view can be **POSITIONED** or **SCALED**.
+1. Allows to create pretty complicated layout.
+
+## View Width & Height
+WrapContent vs MatchParent
+
+## Gravity vs Layout_gravity
+1. NO-gravity by default is Left-aligned
+1. Gravity=center makes the contents of the item aligned center
+1. Layout_gravity aligns the control along with contents to given alignment setting
+
+
 
 
 
