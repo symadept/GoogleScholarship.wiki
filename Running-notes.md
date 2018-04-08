@@ -63,7 +63,10 @@ I am capturing anything that I can't store in mind, here...!
 1. display the info from there
 * Compared to **findviewById** vs **ButterKnife** vs **Data Binding**, **Data Binding** seems to be a winner with less statements and native android library. Worth checking Kotlin for further read.
 
-
+## Responsive Design
+1. Creating layout_land for landscape
+1. Using includes to reuse the layouts by defining them into separate layout
+1. **Note:** layout=layout_name for Data binding
 
 ## Resources
 1. https://developer.android.com/training/constraint-layout/index.html
@@ -93,12 +96,43 @@ I am capturing anything that I can't store in mind, here...!
 1. Heirarchy with flat views
 1. Heirarchy with multiple nested views
 
-
+## Q4:
+`Which Components would require Accessibility - setContentDescription`
+1. Logo Imageview - **Require**
+1. Feedback label - **NOT** Required since the label itself has text that can be read
+1. Input Textedit - **NOT** Required same as label
+1. Text button - **NOT** Required same as label
+1. Image button - **Require**
 
 
 ## Android:text vs Tools:text
 1. Tools:text will show the fake data only in design but in runtime it won't show the faked data
 1. Recommended to use Tools:text always instead of Android:text
+
+# Lesson 13 - Polishing the UI
+## SP vs DP vs DIP
+1. SP: Scale independent pixels - Stays same physical size across different resolutions
+
+### Size vs Density
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Screen%20Density.png)
+#### Density: 
+1. #Pixels in the Physical area of the screen measured in Dots/Inch (DPI)
+1. 5 Density buckets exists in Android:
+| mdpi ~160dpi | hdpi ~240dpi | xhdpi ~320dpi | xxhdpi ~480dpi | xxxhdpi ~640dpi |
+
+#### dp: Density Independent Pixels 
+1. Same physical size across resolutions/Densities
+
+## Multiscreen support
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Multiscreen%20support%20attributes.png)
+### Smallest Width Qualifier: Directory Structure
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Small%20Width%20Qualifier%20-%20Directory%20structure.png)
+#### Choice of Directory w.r.t the above Directory structure
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Choice%20of%20Directories%20for%20Screen%20size.png)
+
+
+
+
 
 
 ## My questions:
