@@ -53,10 +53,21 @@ I am capturing anything that I can't store in mind, here...!
 ## View visibility
 ![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/View%20visibility.png)
 
+## Q1: 
+`<ImageView
+        app:srcCompat="@mipmap/ic_launcher"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="64dp"
+        android:layout_marginTop="64dp"
+        android:background="@color/colorPrimary" />`
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/View-Q1.png)
+* Choose the number that corresponds to the correct rendering for the specified xml code. 
+* **Ans:<1>**
 
-
-
-
+## Android:text vs Tools:text
+1. Tools:text will show the mocked text only in design but in runtime it won't show the mocked text
+1. Recommended use Tools:text always instead of Android:text
 
 
 ## My questions:
