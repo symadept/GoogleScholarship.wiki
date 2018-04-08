@@ -55,6 +55,16 @@ I am capturing anything that I can't store in mind, here...!
 
 ## Bias of the constraint
 
+## Data Binding
+1. Latest Android studio 2.1+ to support Data binding
+1. Enable data binding `databinding.enabled=true` in app/build.gradle file
+1. Surround the layout of the Activity/Fragment with **Layout** tag
+1. Create <Activity/FragmentName>Binding instance
+1. display the info from there
+* Compared to **findviewById** vs **ButterKnife** vs **Data Binding**, **Data Binding** seems to be a winner with less statements and native android library. Worth checking Kotlin for further read.
+
+
+
 ## Resources
 1. https://developer.android.com/training/constraint-layout/index.html
 
