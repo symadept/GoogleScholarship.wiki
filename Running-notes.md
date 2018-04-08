@@ -35,15 +35,23 @@ I am capturing anything that I can't store in mind, here...!
 1. Allows to create pretty complicated layout.
 
 ## View Width & Height
-WrapContent vs MatchParent
+1. WrapContent vs MatchParent
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/View%20Width:Height.png)
 
 ## Gravity vs Layout_gravity
 1. NO-gravity by default is Left-aligned
 1. Gravity=center makes the contents of the item aligned center
 1. Layout_gravity aligns the control along with contents to given alignment setting
+![Gravity vs Layout_gravity](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Gravity_vs_layout_gravity.png)
 
+## Padding vs Margin
+1. Padding is the spacing around the contents within the container
+1. Margin is the spacing around the container within the View/Viewgroup
+1. Visually you can't make difference unless there is some background difference between container & contents and when the contents grow longer, they wrap differently
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Padding%20vs%20Margin.png)
 
-
+## View visibility
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/View%20visibility.png)
 
 
 
