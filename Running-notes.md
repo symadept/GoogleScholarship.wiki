@@ -53,6 +53,11 @@ I am capturing anything that I can't store in mind, here...!
 ## View visibility
 ![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/View%20visibility.png)
 
+## Bias of the constraint
+
+## Resources
+1. https://developer.android.com/training/constraint-layout/index.html
+
 ## Q1: 
 `<ImageView
         app:srcCompat="@mipmap/ic_launcher"
@@ -65,9 +70,25 @@ I am capturing anything that I can't store in mind, here...!
 * Choose the number that corresponds to the correct rendering for the specified xml code. 
 * **Ans:<1>**
 
+## Q2:
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Reference%20view%20Diagram.png)
+1. Stretches the view within 2 views
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Stretches%20the%20view%20horizontally%20limited%20by%20the%202%20views.png)
+1. Centers the view within 2 views
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Centers%20view%20within%202%20side%20views.png)
+
+## Q3:
+`Which Hierarchy view will perform better` **Ans: <1/A>**
+![](https://github.com/symadept/GoogleScholarship/blob/develop/Resources/images/Q3_Heirarchy%20View.png)
+1. Heirarchy with flat views
+1. Heirarchy with multiple nested views
+
+
+
+
 ## Android:text vs Tools:text
-1. Tools:text will show the mocked text only in design but in runtime it won't show the mocked text
-1. Recommended use Tools:text always instead of Android:text
+1. Tools:text will show the fake data only in design but in runtime it won't show the faked data
+1. Recommended to use Tools:text always instead of Android:text
 
 
 ## My questions:
